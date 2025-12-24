@@ -1,0 +1,242 @@
+
+<script
+  async="async"
+  data-cfasync="false"
+  src="https://pl28247836.effectivegatecpm.com/5148175ad46236ffd7b1f9a80e8fe551/invoke.js"
+></script>
+<div id="container-5148175ad46236ffd7b1f9a80e8fe551"></div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Merry Christmas 2025 - Your Magical Gift</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Sofia&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #ffcc00;
+            --xmas-red: #d42426;
+            --neon-green: #39ff14;
+            --dark-bg: #050a0f;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; user-select: none; -webkit-tap-highlight-color: transparent; }
+        body { background-color: var(--dark-bg); color: #fff; font-family: 'Montserrat', sans-serif; text-align: center; overflow-x: hidden; }
+
+        /* --- Magic Box Reveal --- */
+        #reveal-screen {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle, #1a2a6c, #b21f1f, #fdbb2d);
+            z-index: 10000; display: flex; flex-direction: column; justify-content: center; align-items: center;
+            transition: transform 0.8s cubic-bezier(0.7, 0, 0.3, 1);
+        }
+        .gift-box { width: 140px; cursor: pointer; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+
+        /* --- Background Effects --- */
+        #snow-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+
+        .main-container { padding: 20px; max-width: 500px; margin: 0 auto; }
+        .festive-title { font-family: 'Sofia', cursive; color: var(--gold); font-size: 2.5rem; text-shadow: 0 0 15px rgba(255, 204, 0, 0.6); margin: 15px 0; }
+
+        /* --- Decorative Photo Frame --- */
+        .frame-wrapper {
+            position: relative; width: 280px; height: 280px; margin: 20px auto;
+            border: 8px double var(--gold); border-radius: 50%; padding: 10px;
+            background: rgba(255, 255, 255, 0.05); box-shadow: 0 0 30px var(--xmas-red);
+            overflow: hidden;
+        }
+        #user-img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: none; }
+        .placeholder-icon { line-height: 250px; font-size: 5rem; color: rgba(255,255,255,0.1); }
+
+        /* --- Countdown --- */
+        .countdown-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 20px 0; }
+        .time-card { background: rgba(212, 36, 38, 0.2); padding: 10px 5px; border-radius: 8px; border: 1px solid var(--gold); }
+        .time-card span { display: block; font-size: 1.2rem; font-weight: bold; color: var(--gold); }
+
+        /* --- Input Styles --- */
+        .editor-panel { background: rgba(255, 255, 255, 0.03); padding: 20px; border-radius: 15px; margin: 20px 0; border: 1px solid var(--gold); }
+        input[type="text"] { width: 100%; padding: 12px; border-radius: 25px; border: 1px solid var(--gold); background: #000; color: #fff; text-align: center; margin-bottom: 15px; }
+        .upload-trigger { background: var(--xmas-red); color: white; padding: 10px 20px; border-radius: 25px; cursor: pointer; display: inline-block; font-weight: bold; font-size: 14px; }
+
+        /* --- WhatsApp Viral Footer --- */
+        .share-bar { position: fixed; bottom: 0; left: 0; width: 100%; background: #25D366; padding: 15px; z-index: 1000; text-decoration: none; display: flex; justify-content: center; align-items: center; box-shadow: 0 -5px 15px rgba(0,0,0,0.3); }
+        .share-bar span { color: white; font-weight: bold; font-size: 1.1rem; }
+        .share-bar i { margin-right: 10px; font-size: 1.5rem; color: white; }
+
+        .ad-container { margin: 15px 0; min-height: 50px; color: #333; font-size: 10px; background: rgba(255,255,255,0.02); display: flex; align-items: center; justify-content: center; }
+        
+        .music-btn { position: fixed; top: 20px; right: 20px; width: 40px; height: 40px; background: rgba(0,0,0,0.7); border: 1px solid var(--gold); border-radius: 50%; color: var(--gold); z-index: 10001; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+    </style>
+</head>
+<body oncontextmenu="return false;">
+
+    <div class="music-btn" onclick="controlMusic()">
+        <i id="m-icon" class="fas fa-music"></i>
+    </div>
+
+    <div id="reveal-screen" onclick="openGift()">
+        <img src="https://cdn-icons-png.flaticon.com/512/678/678922.png" class="gift-box">
+        <h2 style="color: white; margin-top: 20px; font-family: 'Sofia';">You Have 1 New Gift!</h2>
+        <p style="color: #fff; font-size: 14px; margin-top: 10px;">Click to Open</p>
+    </div>
+
+    <div class="ad-container">ADVERTISEMENT (TOP)</div>
+
+    <canvas id="snow-canvas"></canvas>
+
+    <div class="main-container">
+        <h3 id="from-label" style="color: var(--neon-green);"></h3>
+        <h1 class="festive-title">Merry Christmas 2025</h1>
+
+        <div class="countdown-grid">
+            <div class="time-card"><span id="d">00</span>Days</div>
+            <div class="time-card"><span id="h">00</span>Hrs</div>
+            <div class="time-card"><span id="m">00</span>Min</div>
+            <div class="time-card"><span id="s">00</span>Sec</div>
+        </div>
+
+        <div class="ad-container">ADVERTISEMENT (MIDDLE)</div>
+
+        <div class="frame-wrapper">
+            <div id="p-holder" class="placeholder-icon"><i class="fas fa-snowflake"></i></div>
+            <img id="user-img" alt="Christmas Memory">
+        </div>
+
+        <h2 id="name-view" class="festive-title" style="font-size: 1.8rem;"></h2>
+
+        <div class="editor-panel">
+            <input type="text" id="name-field" placeholder="Write Your Name..." maxlength="25">
+            <label class="upload-trigger">
+                <i class="fas fa-image"></i> Upload Your Photo
+                <input type="file" id="img-input" accept="image/*" style="display:none" onchange="processUpload()">
+            </label>
+            <p id="up-status" style="font-size: 11px; margin-top: 8px; color: var(--gold);"></p>
+        </div>
+
+        <div class="ad-container">ADVERTISEMENT (BOTTOM)</div>
+        
+        <div style="height: 80px;"></div>
+    </div>
+
+    <a href="#" id="wa-share" class="share-bar">
+        <i class="fab fa-whatsapp"></i> <span>Send This Magic Gift!</span>
+    </a>
+
+    <audio id="audio-player" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const API_KEY = "8cc04d7b8f7410978419ebc0368b7921";
+        let globalImgUrl = "";
+        const player = document.getElementById('audio-player');
+
+        // URL Handling
+        const q = new URLSearchParams(window.location.search);
+        if(q.get('name')) {
+            document.getElementById('from-label').innerText = q.get('name') + " is wishing you...";
+            document.getElementById('name-view').innerText = q.get('name');
+        }
+        if(q.get('img')) {
+            globalImgUrl = q.get('img');
+            const img = document.getElementById('user-img');
+            img.src = globalImgUrl;
+            img.style.display = 'block';
+            document.getElementById('p-holder').style.display = 'none';
+        }
+
+        function openGift() {
+            document.getElementById('reveal-screen').style.transform = 'scale(0) rotate(10deg)';
+            player.play().catch(()=>{});
+            initSnow();
+        }
+
+        function controlMusic() {
+            if(player.paused) { player.play(); document.getElementById('m-icon').className = 'fas fa-volume-up'; }
+            else { player.pause(); document.getElementById('m-icon').className = 'fas fa-volume-mute'; }
+        }
+
+        // Timer to New Year 2026
+        const target = new Date("Dec 25, 2025 00:00:00").getTime();
+        setInterval(() => {
+            const now = new Date().getTime();
+            const gap = target - now;
+            document.getElementById('d').innerText = Math.floor(gap / (1000 * 60 * 60 * 24));
+            document.getElementById('h').innerText = Math.floor((gap % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            document.getElementById('m').innerText = Math.floor((gap % (1000 * 60 * 60)) / (1000 * 60));
+            document.getElementById('s').innerText = Math.floor((gap % (1000 * 60)) / 1000);
+        }, 1000);
+
+        // imgBB Upload
+        async function processUpload() {
+            const file = document.getElementById('img-input').files[0];
+            const status = document.getElementById('up-status');
+            if(!file) return;
+
+            status.innerText = "Applying Christmas Magic... ✨";
+            const form = new FormData();
+            form.append("image", file);
+
+            try {
+                const res = await fetch(`https://api.imgbb.com/1/upload?key=${API_KEY}`, { method: "POST", body: form });
+                const json = await res.json();
+                if(json.success) {
+                    globalImgUrl = json.data.url;
+                    document.getElementById('user-img').src = globalImgUrl;
+                    document.getElementById('user-img').style.display = 'block';
+                    document.getElementById('p-holder').style.display = 'none';
+                    status.innerText = "Photo Ready! Enter name & share.";
+                    syncLink();
+                }
+            } catch(e) { status.innerText = "Error! Try again."; }
+        }
+
+        function syncLink() {
+            const name = document.getElementById('name-field').value || "Someone";
+            const base = window.location.href.split('?')[0];
+            const final = `${base}?name=${encodeURIComponent(name)}&img=${encodeURIComponent(globalImgUrl)}`;
+            const text = encodeURIComponent(`🎄 *${name}* has sent you a magical Merry Christmas gift! 🎁\nClick here to see yours: \n`);
+            document.getElementById('wa-share').href = `https://api.whatsapp.com/send?text=${text}${encodeURIComponent(final)}`;
+        }
+
+        document.getElementById('name-field').addEventListener('input', (e) => {
+            document.getElementById('name-view').innerText = e.target.value;
+            syncLink();
+        });
+
+        // Snow Effect
+        function initSnow() {
+            const canvas = document.getElementById('snow-canvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            let flakes = [];
+            for(let i=0; i<100; i++) flakes.push({x: Math.random()*canvas.width, y: Math.random()*canvas.height, r: Math.random()*3+1, d: Math.random()*1});
+            function draw() {
+                ctx.clearRect(0,0,canvas.width, canvas.height);
+                ctx.fillStyle = "white"; ctx.beginPath();
+                flakes.forEach(f => {
+                    ctx.moveTo(f.x, f.y); ctx.arc(f.x, f.y, f.r, 0, Math.PI*2, true);
+                    f.y += Math.cos(f.d) + 1 + f.r/2; f.x += Math.sin(0) * 2;
+                    if(f.y > canvas.height) { f.y = -10; f.x = Math.random()*canvas.width; }
+                });
+                ctx.fill(); requestAnimationFrame(draw);
+            }
+            draw();
+        }
+        syncLink();
+    </script>
+</body>
+</html>
+
+<script
+  async="async"
+  data-cfasync="false"
+  src="https://pl28247836.effectivegatecpm.com/5148175ad46236ffd7b1f9a80e8fe551/invoke.js"
+></script>
+<div id="container-5148175ad46236ffd7b1f9a80e8fe551"></div>
